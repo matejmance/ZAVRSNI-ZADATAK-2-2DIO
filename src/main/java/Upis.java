@@ -12,19 +12,19 @@ public class Upis {
 
     @ManyToOne
     @JoinColumn(name = "IDPolaznik")
-    private Polaznik idPolaznik;
+    private Polaznik polaznik;
 
 
     @ManyToOne
     @JoinColumn(name = "IDProgramObrazovanja")
-    private ProgramObrazovanja idProgramObrazovanja;
+    private ProgramObrazovanja programObrazovanja;
 
     public Upis() {
     }
 
     public Upis(Polaznik idPolaznik, ProgramObrazovanja idProgramObrazovanja) {
-        this.idPolaznik = idPolaznik;
-        this.idProgramObrazovanja = idProgramObrazovanja;
+        this.polaznik = idPolaznik;
+        this.programObrazovanja = idProgramObrazovanja;
     }
 
     public int getUpisId() {
@@ -35,19 +35,19 @@ public class Upis {
         this.upisId = upisId;
     }
 
-    public ProgramObrazovanja getIdProgramObrazovanja() {
-        return idProgramObrazovanja;
+    public ProgramObrazovanja getProgramObrazovanja() {
+        return programObrazovanja;
     }
 
-    public void setIdProgramObrazovanja(ProgramObrazovanja idProgramObrazovanja) {
-        this.idProgramObrazovanja = idProgramObrazovanja;
+    public void setProgramObrazovanja(ProgramObrazovanja programObrazovanja) {
+        this.programObrazovanja = programObrazovanja;
     }
 
-    public Polaznik getIdPolaznik() {
-        return idPolaznik;
+    public Polaznik getPolaznik() {
+        return polaznik;
     }
 
-    public void setIdPolaznik(Polaznik idPolaznik) {
-        this.idPolaznik = idPolaznik;
+    public void setPolaznik(Polaznik polaznik) {
+        this.polaznik = polaznik;
     }
 }
