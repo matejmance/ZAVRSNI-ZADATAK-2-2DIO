@@ -5,7 +5,7 @@ import jakarta.persistence.*;
 public class Polaznik {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "PolaznikID")
     private int polaznikID;
 

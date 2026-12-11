@@ -6,7 +6,7 @@ public class ProgramObrazovanja {
 
 
     @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ProgramObrazovanjaID")
     private int programObrazovanjaID;
 
